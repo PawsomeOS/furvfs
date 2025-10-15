@@ -2,3 +2,18 @@
 name = "furvfs"
 version = "0.1.0"
 edition = "2024"
+
+[features]
+default = ["chrono"]
+std = ["chrono/default"]
+chrono = ["dep:chrono", "chrono/alloc"]
+
+[dependencies]
+spin = "0.5.2"
+# ewesfullib = { git = "https://gitea.puppylab.net/PupTech/ewesfullib.git" }
+ewesfullib = { path = "../ewesfullib" }
+
+[dependencies.chrono]
+optional = true
+version = "0.4.42"
+default-features = false
