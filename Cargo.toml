@@ -10,8 +10,7 @@ chrono = ["dep:chrono", "chrono/alloc"]
 
 [dependencies]
 spin = "0.5.2"
-ewesfullib = { git = "https://gitea.puppylab.net/PupTech/ewesfullib.git" }
-# ewesfullib = { path = "../ewesfullib" }
+ewesfullib = { version = "0.1", git = "https://github.com/PawsomeOS/ewesfullib" }
 
 [dependencies.chrono]
 optional = true
